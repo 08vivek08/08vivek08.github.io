@@ -1,0 +1,44 @@
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Stack vertically by default or use full width for detailed list */
+  gap: 30px;
+}
+
+@media (min-width: 768px) {
+  .projects-grid {
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  }
+}
+
+.project-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-description {
+  padding-left: 20px;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.project-description li {
+  margin-bottom: 5px;
+}
+
+.technologies {
+  margin-bottom: 15px;
+}
+
+.tech-badge {
+  display: inline-block;
+  background-color: #eee;
+  padding: 5px 10px;
+  border-radius: 15px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
